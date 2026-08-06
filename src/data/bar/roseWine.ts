@@ -1,0 +1,48 @@
+import type { Product } from "../../types/Product";
+
+export const roseWine: Product[] = [
+  {
+    id: 901,
+    name: "Buntsandstein",
+    category: "Вино",
+    subcategory: "Розе",
+    percentage: 100,
+    favorite: false,
+    selected: false,
+    updatedBy: "",
+    updatedAt: "",
+  },
+  {
+    id: 902,
+    name: "Saint Clair Rosé",
+    category: "Вино",
+    subcategory: "Розе",
+    percentage: 100,
+    favorite: false,
+    selected: false,
+    updatedBy: "",
+    updatedAt: "",
+  },
+  {
+    id: 903,
+    name: "Minuty",
+    category: "Вино",
+    subcategory: "Розе",
+    percentage: 100,
+    favorite: false,
+    selected: false,
+    updatedBy: "",
+    updatedAt: "",
+  },
+  {
+    id: 904,
+    name: "Saint Pierre",
+    category: "Вино",
+    subcategory: "Розе",
+    percentage: 100,
+    favorite: false,
+    selected: false,
+    updatedBy: "",
+    updatedAt: "",
+  },
+];
